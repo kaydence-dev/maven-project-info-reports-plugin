@@ -134,7 +134,7 @@ public class PluginsReport extends AbstractProjectInfoReport {
          * @param buildingRequest {@link ProjectBuildingRequest}
          *
          */
-        public PluginsRenderer(
+        PluginsRenderer(
                 Log log,
                 Sink sink,
                 Locale locale,

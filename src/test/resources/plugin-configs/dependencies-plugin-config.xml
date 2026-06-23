@@ -26,8 +26,8 @@ under the License.
   <name>dependencies project info</name>
   <dependencies>
     <dependency>
-      <groupId>junit</groupId>
-      <artifactId>junit</artifactId>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
       <version>3.8.1</version>
       <scope>test</scope>
     </dependency>
