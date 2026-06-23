@@ -147,7 +147,7 @@ public class PluginManagementReport extends AbstractProjectInfoReport {
          * @param buildingRequest {@link ProjectBuildingRequest}
          * @param excludes the list of plugins to be excluded from the report
          */
-        public PluginManagementRenderer(
+        PluginManagementRenderer(
                 Log log,
                 Sink sink,
                 Locale locale,

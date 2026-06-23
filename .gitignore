@@ -16,3 +16,6 @@ out/
 .java-version
 .checkstyle
 *.versionsBackup
+
+# graphify knowledge graph (kaydence tooling)
+graphify-out/
